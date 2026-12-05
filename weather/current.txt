@@ -1,2 +1,2 @@
-# Generated from Open-Meteo WMO weather code: 77
-scenario=rain
+# Generated from Open-Meteo WMO weather code: 48
+scenario=overcast
