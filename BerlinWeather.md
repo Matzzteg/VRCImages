@@ -1,2 +1,2 @@
 
-Fog
+Light rain
