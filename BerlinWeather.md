@@ -1,2 +1,2 @@
 
-Light drizzle
+Partly Cloudy
